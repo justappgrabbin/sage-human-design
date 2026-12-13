@@ -1,0 +1,6 @@
+{
+  "name": "Human Design",
+  "description": "Deterministic Rave BodyGraph, Deep Interpretation Maps, Planetary Returns, Transits, Composite Synastry, 7-14 Day Self-Experiment Log, and AI Reading Consultant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

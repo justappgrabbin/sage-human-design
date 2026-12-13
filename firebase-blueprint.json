@@ -1,0 +1,330 @@
+{
+  "entities": {
+    "SavedChart": {
+      "title": "SavedChart",
+      "description": "User birth chart input parameters for deterministic Rave BodyGraph calculation.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Authenticated owner UID."
+        },
+        "name": {
+          "type": "string",
+          "description": "Display name for this chart profile."
+        },
+        "birthDate": {
+          "type": "string",
+          "description": "Local Gregorian birth date in YYYY-MM-DD format."
+        },
+        "birthTime": {
+          "type": "string",
+          "description": "Local 24-hour birth time in HH:mm format."
+        },
+        "timezoneId": {
+          "type": "string",
+          "description": "IANA timezone identifier (e.g. America/New_York) or UTC offset tag."
+        },
+        "utcOffsetMinutes": {
+          "type": "integer",
+          "description": "Manual UTC offset in minutes when overriding IANA rules."
+        },
+        "uncertaintyMinutes": {
+          "type": "integer",
+          "description": "Birth time uncertainty window in minutes (0 to 720)."
+        },
+        "nodeMode": {
+          "type": "string",
+          "enum": ["true", "mean"],
+          "description": "Lunar node calculation mode."
+        },
+        "placeLabel": {
+          "type": "string",
+          "description": "Optional city/region label used for historical timezone context."
+        },
+        "primaryChart": {
+          "type": "boolean",
+          "description": "Whether this is the user's primary natal chart."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server creation timestamp written via FieldValue.serverTimestamp()."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server update timestamp written via FieldValue.serverTimestamp()."
+        }
+      },
+      "required": [
+        "userId",
+        "name",
+        "birthDate",
+        "birthTime",
+        "timezoneId",
+        "utcOffsetMinutes",
+        "uncertaintyMinutes",
+        "nodeMode",
+        "primaryChart",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "SelfExperimentEntry": {
+      "title": "SelfExperimentEntry",
+      "description": "7-14 day Human Design self-observation experiment record from human-design-reader.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Authenticated owner UID."
+        },
+        "chartId": {
+          "type": "string",
+          "description": "Associated SavedChart document ID."
+        },
+        "dayNumber": {
+          "type": "integer",
+          "description": "Experiment day index (1 to 30)."
+        },
+        "hypothesis": {
+          "type": "string",
+          "description": "Chart-based observation hypothesis being tested."
+        },
+        "context": {
+          "type": "string",
+          "description": "Real-world situation or trigger."
+        },
+        "somaticSignal": {
+          "type": "string",
+          "description": "Body, sacral, splenic, or emotional wave signal noticed."
+        },
+        "actionTaken": {
+          "type": "string",
+          "description": "Decision or reversible action taken."
+        },
+        "outcome": {
+          "type": "string",
+          "description": "Observed real-world outcome."
+        },
+        "verdict": {
+          "type": "string",
+          "enum": ["observing", "supported", "refuted", "inconclusive"],
+          "description": "Whether the real evidence supported or refuted the hypothesis."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server creation timestamp written via FieldValue.serverTimestamp()."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server update timestamp written via FieldValue.serverTimestamp()."
+        }
+      },
+      "required": [
+        "userId",
+        "chartId",
+        "dayNumber",
+        "hypothesis",
+        "context",
+        "somaticSignal",
+        "actionTaken",
+        "outcome",
+        "verdict",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "ConsultationMessage": {
+      "title": "ConsultationMessage",
+      "description": "AI consultant chat turn grounded in a specific chart.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Authenticated owner UID."
+        },
+        "chartId": {
+          "type": "string",
+          "description": "Associated SavedChart document ID."
+        },
+        "role": {
+          "type": "string",
+          "enum": ["user", "assistant"],
+          "description": "Message speaker role."
+        },
+        "content": {
+          "type": "string",
+          "description": "Message text."
+        },
+        "mapContext": {
+          "type": "string",
+          "description": "Optional interpretation map or lens context label."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server creation timestamp written via FieldValue.serverTimestamp()."
+        }
+      },
+      "required": [
+        "userId",
+        "chartId",
+        "role",
+        "content",
+        "createdAt"
+      ]
+    },
+    "SelfManualProfile": {
+      "title": "SelfManualProfile",
+      "description": "User-consented Personal Self-Manual (Mimo Deep Interview V1/V2) combining Human Design chart context and life-evidence value hierarchy.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "chartId": { "type": "string" },
+        "version": { "type": "integer" },
+        "title": { "type": "string" },
+        "valueHierarchy": { "type": "string" },
+        "decisionPrinciples": { "type": "string" },
+        "coreTension": { "type": "string" },
+        "operatingQuestions": { "type": "string" },
+        "fullMarkdown": { "type": "string" },
+        "consentedForChoiceSupport": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "userId",
+        "chartId",
+        "version",
+        "title",
+        "valueHierarchy",
+        "decisionPrinciples",
+        "coreTension",
+        "operatingQuestions",
+        "fullMarkdown",
+        "consentedForChoiceSupport",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "ResonanceBeacon": {
+      "title": "ResonanceBeacon",
+      "description": "Opt-in non-PII Human Design mechanics, Coach-learned goals/dreams, potential offering, and city/timezone location for resonance-based energetic exchanges.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "displayName": { "type": "string" },
+        "hdType": { "type": "string" },
+        "authority": { "type": "string" },
+        "profileCode": { "type": "string" },
+        "incarnationCross": { "type": "string" },
+        "incarnationQuarter": { "type": "string" },
+        "definedCenters": { "type": "array" },
+        "activatedGates": { "type": "array" },
+        "sunEarthGateLines": { "type": "array" },
+        "draconicMeanSunGate": { "type": "integer" },
+        "draconicTrueSunGate": { "type": "integer" },
+        "faganSunGate": { "type": "integer" },
+        "locationCity": { "type": "string" },
+        "timezoneId": { "type": "string" },
+        "utcOffsetMinutes": { "type": "integer" },
+        "goalsAndDreams": { "type": "string" },
+        "energeticOffering": { "type": "string" },
+        "seekingSupport": { "type": "string" },
+        "openForExchange": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "userId",
+        "displayName",
+        "hdType",
+        "authority",
+        "profileCode",
+        "incarnationCross",
+        "incarnationQuarter",
+        "definedCenters",
+        "activatedGates",
+        "sunEarthGateLines",
+        "draconicMeanSunGate",
+        "draconicTrueSunGate",
+        "faganSunGate",
+        "locationCity",
+        "timezoneId",
+        "utcOffsetMinutes",
+        "goalsAndDreams",
+        "energeticOffering",
+        "seekingSupport",
+        "openForExchange",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "ResonanceLink": {
+      "title": "ResonanceLink",
+      "description": "Energetic exchange proposal and mutual link between two users based on Human Design resonance, goals, and location.",
+      "type": "object",
+      "properties": {
+        "fromUserId": { "type": "string" },
+        "toUserId": { "type": "string" },
+        "fromName": { "type": "string" },
+        "toName": { "type": "string" },
+        "memberUids": { "type": "array" },
+        "resonanceScore": { "type": "integer" },
+        "electromagneticChannels": { "type": "array" },
+        "exchangeProposal": { "type": "string" },
+        "locationNote": { "type": "string" },
+        "status": {
+          "type": "string",
+          "enum": ["proposed", "accepted", "declined", "completed"]
+        },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "fromUserId",
+        "toUserId",
+        "fromName",
+        "toName",
+        "memberUids",
+        "resonanceScore",
+        "electromagneticChannels",
+        "exchangeProposal",
+        "locationNote",
+        "status",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}/charts/{chartId}": {
+      "schema": { "$ref": "#/entities/SavedChart" },
+      "description": "User-owned saved birth chart profiles."
+    },
+    "/users/{userId}/experiments/{experimentId}": {
+      "schema": { "$ref": "#/entities/SelfExperimentEntry" },
+      "description": "User-owned 7-14 day Human Design self-experiment logs."
+    },
+    "/users/{userId}/consultations/{messageId}": {
+      "schema": { "$ref": "#/entities/ConsultationMessage" },
+      "description": "User-owned AI consultant messages tied to saved charts."
+    },
+    "/users/{userId}/self_manuals/{manualId}": {
+      "schema": { "$ref": "#/entities/SelfManualProfile" },
+      "description": "User-consented Mimo Personal Self-Manual versions."
+    },
+    "/resonance_beacons/{beaconId}": {
+      "schema": { "$ref": "#/entities/ResonanceBeacon" },
+      "description": "Opt-in non-PII Resonance Network beacons keyed by owner UID."
+    },
+    "/resonance_links/{linkId}": {
+      "schema": { "$ref": "#/entities/ResonanceLink" },
+      "description": "Mutual energetic exchange proposals and links between signed-in members."
+    }
+  }
+}

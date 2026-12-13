@@ -1,0 +1,1844 @@
+{
+  "raveMandalaOrder": [
+    41,
+    19,
+    13,
+    49,
+    30,
+    55,
+    37,
+    63,
+    22,
+    36,
+    25,
+    17,
+    21,
+    51,
+    42,
+    3,
+    27,
+    24,
+    2,
+    23,
+    8,
+    20,
+    16,
+    35,
+    45,
+    12,
+    15,
+    52,
+    39,
+    53,
+    62,
+    56,
+    31,
+    33,
+    7,
+    4,
+    29,
+    59,
+    40,
+    64,
+    47,
+    6,
+    46,
+    18,
+    48,
+    57,
+    32,
+    50,
+    28,
+    44,
+    1,
+    43,
+    14,
+    34,
+    9,
+    5,
+    26,
+    11,
+    10,
+    58,
+    38,
+    54,
+    61,
+    60
+  ],
+  "planetOrder": [
+    "sun",
+    "earth",
+    "north_node",
+    "south_node",
+    "moon",
+    "mercury",
+    "venus",
+    "mars",
+    "jupiter",
+    "saturn",
+    "uranus",
+    "neptune",
+    "pluto"
+  ],
+  "planetMeta": {
+    "sun": {
+      "symbol": "\u2609",
+      "name": "Sun"
+    },
+    "earth": {
+      "symbol": "\u2295",
+      "name": "Earth"
+    },
+    "north_node": {
+      "symbol": "\u260a",
+      "name": "North Node"
+    },
+    "south_node": {
+      "symbol": "\u260b",
+      "name": "South Node"
+    },
+    "moon": {
+      "symbol": "\u263d",
+      "name": "Moon"
+    },
+    "mercury": {
+      "symbol": "\u263f",
+      "name": "Mercury"
+    },
+    "venus": {
+      "symbol": "\u2640",
+      "name": "Venus"
+    },
+    "mars": {
+      "symbol": "\u2642",
+      "name": "Mars"
+    },
+    "jupiter": {
+      "symbol": "\u2643",
+      "name": "Jupiter"
+    },
+    "saturn": {
+      "symbol": "\u2644",
+      "name": "Saturn"
+    },
+    "uranus": {
+      "symbol": "\u2645",
+      "name": "Uranus"
+    },
+    "neptune": {
+      "symbol": "\u2646",
+      "name": "Neptune"
+    },
+    "pluto": {
+      "symbol": "\u2647",
+      "name": "Pluto"
+    }
+  },
+  "motorCenters": [
+    "sacral",
+    "heart",
+    "solarPlexus",
+    "root"
+  ],
+  "centersMeta": {
+    "head": {
+      "name": "Head",
+      "definedTheme": "Consistent source of inspiration and mental pressure to question.",
+      "undefinedTheme": "Takes in and amplifies outside inspiration; prone to thinking about questions that aren't yours to solve."
+    },
+    "ajna": {
+      "name": "Ajna",
+      "definedTheme": "Fixed cognitive process for organizing concepts, models, and mental certainty.",
+      "undefinedTheme": "Open, multi-perspective mind; avoid forcing yourself to appear fixed or certain."
+    },
+    "throat": {
+      "name": "Throat",
+      "definedTheme": "Consistent voice and manifestation outlet for bringing energy into form.",
+      "undefinedTheme": "Wait for response or invitation before speaking or initiating; avoid speaking just to capture attention."
+    },
+    "g": {
+      "name": "G Center",
+      "definedTheme": "Consistent inner compass of identity, love, and life direction.",
+      "undefinedTheme": "Chameleon of direction and identity; choosing the right physical place and companions is decisive."
+    },
+    "heart": {
+      "name": "Heart / Ego",
+      "definedTheme": "Consistent willpower, material drive, and capacity to keep promises when aligned.",
+      "undefinedTheme": "Nothing to prove to anyone; be fiercely selective before making promises or taking on debt."
+    },
+    "sacral": {
+      "name": "Sacral",
+      "definedTheme": "Sustainable life-force and generative work engine governed by gut response.",
+      "undefinedTheme": "Not designed for consistent stamina; stop before exhaustion and rest alone to discharge amplified work energy."
+    },
+    "spleen": {
+      "name": "Spleen",
+      "definedTheme": "Consistent present-moment survival intuition, immune alertness, and spontaneous knowing.",
+      "undefinedTheme": "Prone to holding onto unhealthy jobs, habits, or people out of fear; practice letting go cleanly."
+    },
+    "solarPlexus": {
+      "name": "Solar Plexus",
+      "definedTheme": "Cyclical emotional wave chemistry; clarity emerges only over time\u2014never decide impulsively.",
+      "undefinedTheme": "Absorbs and magnifies others' emotional waves; guard emotional boundaries and stay objective."
+    },
+    "root": {
+      "name": "Root",
+      "definedTheme": "Consistent adrenal drive and personal pulse under pressure.",
+      "undefinedTheme": "Amplifies external urgency and rushes to get things done just to escape the feeling of pressure."
+    }
+  },
+  "gatesMeta": {
+    "1": {
+      "gate": 1,
+      "center": "g",
+      "quarter": "mutation",
+      "name": "Self-Expression",
+      "hexagram": "Ch'ien \u2014 The Creative",
+      "keyword": "Original self-expression and creative individuality"
+    },
+    "2": {
+      "gate": 2,
+      "center": "g",
+      "quarter": "civilization",
+      "name": "Direction of the Self",
+      "hexagram": "K'un \u2014 The Receptive",
+      "keyword": "Magnetic inner compass and natural receptivity to direction"
+    },
+    "3": {
+      "gate": 3,
+      "center": "sacral",
+      "quarter": "initiation",
+      "name": "Ordering",
+      "hexagram": "Chun \u2014 Difficulty at the Beginning",
+      "keyword": "Ordering chaos and birthing mutation through patience"
+    },
+    "4": {
+      "gate": 4,
+      "center": "ajna",
+      "quarter": "duality",
+      "name": "Formulization",
+      "hexagram": "Meng \u2014 Youthful Folly",
+      "keyword": "Mental formulization and testing logical answers"
+    },
+    "5": {
+      "gate": 5,
+      "center": "sacral",
+      "quarter": "mutation",
+      "name": "Fixed Rhythms",
+      "hexagram": "Hsu \u2014 Waiting",
+      "keyword": "Fixed natural rhythms and patient attunement to timing"
+    },
+    "6": {
+      "gate": 6,
+      "center": "solarPlexus",
+      "quarter": "duality",
+      "name": "Friction",
+      "hexagram": "Sung \u2014 Conflict",
+      "keyword": "Emotional friction, intimacy boundary, and peace-seeking"
+    },
+    "7": {
+      "gate": 7,
+      "center": "g",
+      "quarter": "duality",
+      "name": "Role of the Self",
+      "hexagram": "Shih \u2014 The Army",
+      "keyword": "Interactive leadership and guiding collective direction"
+    },
+    "8": {
+      "gate": 8,
+      "center": "throat",
+      "quarter": "civilization",
+      "name": "Contribution",
+      "hexagram": "Pi \u2014 Holding Together",
+      "keyword": "Holding together through authentic creative contribution"
+    },
+    "9": {
+      "gate": 9,
+      "center": "sacral",
+      "quarter": "mutation",
+      "name": "Focus",
+      "hexagram": "Hsiao Ch'u \u2014 Taming Power of the Small",
+      "keyword": "Concentrated focus on decisive small details"
+    },
+    "10": {
+      "gate": 10,
+      "center": "g",
+      "quarter": "mutation",
+      "name": "Behavior of the Self",
+      "hexagram": "Lu \u2014 Treading",
+      "keyword": "Self-love, authentic behavior, and walking your own path"
+    },
+    "11": {
+      "gate": 11,
+      "center": "ajna",
+      "quarter": "mutation",
+      "name": "Ideas",
+      "hexagram": "T'ai \u2014 Peace",
+      "keyword": "Fluid stream of ideas and conceptual imagery"
+    },
+    "12": {
+      "gate": 12,
+      "center": "throat",
+      "quarter": "civilization",
+      "name": "Caution",
+      "hexagram": "P'i \u2014 Standstill",
+      "keyword": "Emotional caution and pausing until the mood opens voice"
+    },
+    "13": {
+      "gate": 13,
+      "center": "g",
+      "quarter": "initiation",
+      "name": "The Listener",
+      "hexagram": "T'ung Jen \u2014 Fellowship",
+      "keyword": "Deep listening, holding secrets, and distilling shared history"
+    },
+    "14": {
+      "gate": 14,
+      "center": "sacral",
+      "quarter": "mutation",
+      "name": "Power Skills",
+      "hexagram": "Ta Yu \u2014 Possession in Great Measure",
+      "keyword": "Fueling life-force toward empowering abundance"
+    },
+    "15": {
+      "gate": 15,
+      "center": "g",
+      "quarter": "civilization",
+      "name": "Extremes",
+      "hexagram": "Ch'ien \u2014 Modesty",
+      "keyword": "Extreme rhythms and inclusive love of human diversity"
+    },
+    "16": {
+      "gate": 16,
+      "center": "throat",
+      "quarter": "civilization",
+      "name": "Skills",
+      "hexagram": "Yu \u2014 Enthusiasm",
+      "keyword": "Disciplined skill-building and enthusiastic mastery"
+    },
+    "17": {
+      "gate": 17,
+      "center": "ajna",
+      "quarter": "initiation",
+      "name": "Opinions",
+      "hexagram": "Sui \u2014 Following",
+      "keyword": "Logical patterns, foresight, and grounded opinions"
+    },
+    "18": {
+      "gate": 18,
+      "center": "spleen",
+      "quarter": "duality",
+      "name": "Correction",
+      "hexagram": "Ku \u2014 Work on What Has Been Spoilt",
+      "keyword": "Alertness to flaws and perfecting health or systems"
+    },
+    "19": {
+      "gate": 19,
+      "center": "root",
+      "quarter": "mutation",
+      "name": "Wanting",
+      "hexagram": "Lin \u2014 Approach",
+      "keyword": "Tribal sensitivity to basic needs, touch, and belonging"
+    },
+    "20": {
+      "gate": 20,
+      "center": "throat",
+      "quarter": "civilization",
+      "name": "The Now",
+      "hexagram": "Kuan \u2014 Contemplation",
+      "keyword": "Awake presence and expressing what is true right now"
+    },
+    "21": {
+      "gate": 21,
+      "center": "heart",
+      "quarter": "initiation",
+      "name": "The Hunter",
+      "hexagram": "Shih Ho \u2014 Biting Through",
+      "keyword": "Material control, self-governance, and autonomous stewardship"
+    },
+    "22": {
+      "gate": 22,
+      "center": "solarPlexus",
+      "quarter": "initiation",
+      "name": "Openness",
+      "hexagram": "Pi \u2014 Grace",
+      "keyword": "Social openness, grace, and attentive listening when in mood"
+    },
+    "23": {
+      "gate": 23,
+      "center": "throat",
+      "quarter": "civilization",
+      "name": "Assimilation",
+      "hexagram": "Po \u2014 Splitting Apart",
+      "keyword": "Assimilating insight into simple, clear language"
+    },
+    "24": {
+      "gate": 24,
+      "center": "ajna",
+      "quarter": "initiation",
+      "name": "Rationalization",
+      "hexagram": "Fu \u2014 Return",
+      "keyword": "Quiet mental recursion until silence yields insight"
+    },
+    "25": {
+      "gate": 25,
+      "center": "g",
+      "quarter": "initiation",
+      "name": "Spirit of the Self",
+      "hexagram": "Wu Wang \u2014 Innocence",
+      "keyword": "Unconditional love and innocent spirit through shock"
+    },
+    "26": {
+      "gate": 26,
+      "center": "heart",
+      "quarter": "mutation",
+      "name": "The Egoist",
+      "hexagram": "Ta Ch'u \u2014 Taming Power of the Great",
+      "keyword": "Strategic storytelling, persuasion, and rested willpower"
+    },
+    "27": {
+      "gate": 27,
+      "center": "sacral",
+      "quarter": "initiation",
+      "name": "Caring",
+      "hexagram": "I \u2014 Nourishment",
+      "keyword": "Caring for life after anchoring your own nourishment"
+    },
+    "28": {
+      "gate": 28,
+      "center": "spleen",
+      "quarter": "duality",
+      "name": "The Game Player",
+      "hexagram": "Ta Kuo \u2014 Preponderance of the Great",
+      "keyword": "Facing fear in pursuit of authentic existential meaning"
+    },
+    "29": {
+      "gate": 29,
+      "center": "sacral",
+      "quarter": "duality",
+      "name": "The Abysmal",
+      "hexagram": "K'an \u2014 The Abysmal",
+      "keyword": "Total experiential commitment through an aligned 'Yes'"
+    },
+    "30": {
+      "gate": 30,
+      "center": "solarPlexus",
+      "quarter": "initiation",
+      "name": "Feelings",
+      "hexagram": "Li \u2014 The Clinging Fire",
+      "keyword": "Passionate longing and surrendering to lived experience"
+    },
+    "31": {
+      "gate": 31,
+      "center": "throat",
+      "quarter": "civilization",
+      "name": "Leading",
+      "hexagram": "Hsien \u2014 Influence",
+      "keyword": "Democratic leadership speaking for future direction"
+    },
+    "32": {
+      "gate": 32,
+      "center": "spleen",
+      "quarter": "duality",
+      "name": "Continuity",
+      "hexagram": "Heng \u2014 Duration",
+      "keyword": "Instinctive nose for enduring value and steady continuity"
+    },
+    "33": {
+      "gate": 33,
+      "center": "throat",
+      "quarter": "civilization",
+      "name": "Privacy",
+      "hexagram": "Tun \u2014 Retreat",
+      "keyword": "Privacy, withdrawal, and distilling experience into memory"
+    },
+    "34": {
+      "gate": 34,
+      "center": "sacral",
+      "quarter": "mutation",
+      "name": "Power",
+      "hexagram": "Ta Chuang \u2014 Power of the Great",
+      "keyword": "Raw sacral power awaiting genuine response"
+    },
+    "35": {
+      "gate": 35,
+      "center": "throat",
+      "quarter": "civilization",
+      "name": "Change",
+      "hexagram": "Chin \u2014 Progress",
+      "keyword": "Desire for new emotional experience and sharing the ride"
+    },
+    "36": {
+      "gate": 36,
+      "center": "solarPlexus",
+      "quarter": "initiation",
+      "name": "Crisis",
+      "hexagram": "Ming I \u2014 Darkening of the Light",
+      "keyword": "Crisis navigation leading to deep emotional maturity"
+    },
+    "37": {
+      "gate": 37,
+      "center": "solarPlexus",
+      "quarter": "initiation",
+      "name": "Friendship",
+      "hexagram": "Chia Jen \u2014 The Family",
+      "keyword": "Warmth, loyalty, and reciprocal family/community bargains"
+    },
+    "38": {
+      "gate": 38,
+      "center": "root",
+      "quarter": "mutation",
+      "name": "The Fighter",
+      "hexagram": "K'uei \u2014 Opposition",
+      "keyword": "Stubborn individual struggle for meaningful purpose"
+    },
+    "39": {
+      "gate": 39,
+      "center": "root",
+      "quarter": "civilization",
+      "name": "Provocation",
+      "hexagram": "Chien \u2014 Obstruction",
+      "keyword": "Provocation stirring emotional spirit into awareness"
+    },
+    "40": {
+      "gate": 40,
+      "center": "heart",
+      "quarter": "duality",
+      "name": "Aloneness",
+      "hexagram": "Hsieh \u2014 Deliverance",
+      "keyword": "Clear exchange balancing dedicated work with solitude"
+    },
+    "41": {
+      "gate": 41,
+      "center": "root",
+      "quarter": "mutation",
+      "name": "Contraction",
+      "hexagram": "Sun \u2014 Decrease",
+      "keyword": "The start codon of human desire and experiential dreams"
+    },
+    "42": {
+      "gate": 42,
+      "center": "sacral",
+      "quarter": "initiation",
+      "name": "Growth",
+      "hexagram": "I \u2014 Increase",
+      "keyword": "Closing full cycles from entry through growth to release"
+    },
+    "43": {
+      "gate": 43,
+      "center": "ajna",
+      "quarter": "mutation",
+      "name": "Insight",
+      "hexagram": "Kuai \u2014 Breakthrough",
+      "keyword": "Inner acoustic insight waiting for right invitation"
+    },
+    "44": {
+      "gate": 44,
+      "center": "spleen",
+      "quarter": "duality",
+      "name": "Alertness",
+      "hexagram": "Kou \u2014 Coming to Meet",
+      "keyword": "Instinctive alertness to past patterns and right allies"
+    },
+    "45": {
+      "gate": 45,
+      "center": "throat",
+      "quarter": "civilization",
+      "name": "The Gatherer",
+      "hexagram": "Ts'ui \u2014 Gathering Together",
+      "keyword": "Coordinating tribal resources and material governance"
+    },
+    "46": {
+      "gate": 46,
+      "center": "g",
+      "quarter": "duality",
+      "name": "Determination of the Self",
+      "hexagram": "Sheng \u2014 Pushing Upward",
+      "keyword": "Sensory love of the body and serendipity in the right place"
+    },
+    "47": {
+      "gate": 47,
+      "center": "ajna",
+      "quarter": "duality",
+      "name": "Realization",
+      "hexagram": "K'un \u2014 Oppression",
+      "keyword": "Making sense of scattered memories into sudden realization"
+    },
+    "48": {
+      "gate": 48,
+      "center": "spleen",
+      "quarter": "duality",
+      "name": "Depth",
+      "hexagram": "Ching \u2014 The Well",
+      "keyword": "Intuitive depth and resourcefulness seeking mastery"
+    },
+    "49": {
+      "gate": 49,
+      "center": "solarPlexus",
+      "quarter": "initiation",
+      "name": "Principles",
+      "hexagram": "Ko \u2014 Revolution",
+      "keyword": "Sensitivity to principles, fairness, and relational revolutions"
+    },
+    "50": {
+      "gate": 50,
+      "center": "spleen",
+      "quarter": "duality",
+      "name": "Values",
+      "hexagram": "Ting \u2014 The Cauldron",
+      "keyword": "Guarding communal values, laws, and sustaining care"
+    },
+    "51": {
+      "gate": 51,
+      "center": "heart",
+      "quarter": "initiation",
+      "name": "Shock",
+      "hexagram": "Chen \u2014 The Arousing",
+      "keyword": "Courageous initiation and steadiness through sudden shock"
+    },
+    "52": {
+      "gate": 52,
+      "center": "root",
+      "quarter": "civilization",
+      "name": "Stillness",
+      "hexagram": "Ken \u2014 Keeping Still",
+      "keyword": "Stillness that anchors pressure into sustained concentration"
+    },
+    "53": {
+      "gate": 53,
+      "center": "root",
+      "quarter": "civilization",
+      "name": "Beginnings",
+      "hexagram": "Chien \u2014 Development",
+      "keyword": "Initiating gradual, organic cycles one step at a time"
+    },
+    "54": {
+      "gate": 54,
+      "center": "root",
+      "quarter": "mutation",
+      "name": "Drive",
+      "hexagram": "Kuei Mei \u2014 The Marrying Maiden",
+      "keyword": "Drive for material rise and transformation through allies"
+    },
+    "55": {
+      "gate": 55,
+      "center": "solarPlexus",
+      "quarter": "initiation",
+      "name": "Spirit",
+      "hexagram": "Feng \u2014 Abundance",
+      "keyword": "Emotional and spiritual abundance born in changing moods"
+    },
+    "56": {
+      "gate": 56,
+      "center": "throat",
+      "quarter": "civilization",
+      "name": "Stimulation",
+      "hexagram": "Lu \u2014 The Wanderer",
+      "keyword": "Storytelling from lived wandering that sparks reflection"
+    },
+    "57": {
+      "gate": 57,
+      "center": "spleen",
+      "quarter": "duality",
+      "name": "Intuitive Clarity",
+      "hexagram": "Sun \u2014 The Gentle",
+      "keyword": "Penetrating intuitive clarity in the acoustic present"
+    },
+    "58": {
+      "gate": 58,
+      "center": "root",
+      "quarter": "mutation",
+      "name": "Vitality",
+      "hexagram": "Tui \u2014 The Joyous",
+      "keyword": "Vital joy in questioning and improving life's patterns"
+    },
+    "59": {
+      "gate": 59,
+      "center": "sacral",
+      "quarter": "duality",
+      "name": "Sexuality",
+      "hexagram": "Huan \u2014 Dispersion",
+      "keyword": "Intimacy that dissolves aura barriers and sparks creation"
+    },
+    "60": {
+      "gate": 60,
+      "center": "root",
+      "quarter": "mutation",
+      "name": "Acceptance",
+      "hexagram": "Chieh \u2014 Limitation",
+      "keyword": "Accepting structure as the fertile vessel of innovation"
+    },
+    "61": {
+      "gate": 61,
+      "center": "head",
+      "quarter": "mutation",
+      "name": "Mystery",
+      "hexagram": "Chung Fu \u2014 Inner Truth",
+      "keyword": "Mental contemplation of life's deep unknown mysteries"
+    },
+    "62": {
+      "gate": 62,
+      "center": "throat",
+      "quarter": "civilization",
+      "name": "Details",
+      "hexagram": "Hsiao Kuo \u2014 Preponderance of the Small",
+      "keyword": "Organizing factual details and naming concepts clearly"
+    },
+    "63": {
+      "gate": 63,
+      "center": "head",
+      "quarter": "initiation",
+      "name": "Doubt",
+      "hexagram": "Chi Chi \u2014 After Completion",
+      "keyword": "Logical doubt testing whether patterns actually hold"
+    },
+    "64": {
+      "gate": 64,
+      "center": "head",
+      "quarter": "duality",
+      "name": "Confusion",
+      "hexagram": "Wei Chi \u2014 Before Completion",
+      "keyword": "Visual memory replay awaiting timeless insight"
+    }
+  },
+  "channels": [
+    {
+      "id": "47-64",
+      "paddedId": "47-64",
+      "gates": [
+        47,
+        64
+      ],
+      "centers": [
+        "ajna",
+        "head"
+      ],
+      "name": "Abstraction",
+      "circuitGroup": "collective",
+      "subCircuit": "sensing",
+      "userLine": "Mental fragments assemble into pictures in their own time; trust the simmering process instead of forcing premature certainty."
+    },
+    {
+      "id": "24-61",
+      "paddedId": "24-61",
+      "gates": [
+        24,
+        61
+      ],
+      "centers": [
+        "ajna",
+        "head"
+      ],
+      "name": "Awareness",
+      "circuitGroup": "individual",
+      "subCircuit": "knowing",
+      "userLine": "You return again and again to a mystery until the inner knowing clicks; honor the quiet cycle instead of panicking for instant answers."
+    },
+    {
+      "id": "4-63",
+      "paddedId": "04-63",
+      "gates": [
+        4,
+        63
+      ],
+      "centers": [
+        "ajna",
+        "head"
+      ],
+      "name": "Logic",
+      "circuitGroup": "collective",
+      "subCircuit": "understanding",
+      "userLine": "You naturally ask 'does this actually hold up?'; turning doubt into sharp inquiry is a superpower, while doubting yourself is a trap."
+    },
+    {
+      "id": "17-62",
+      "paddedId": "17-62",
+      "gates": [
+        17,
+        62
+      ],
+      "centers": [
+        "ajna",
+        "throat"
+      ],
+      "name": "Acceptance",
+      "circuitGroup": "collective",
+      "subCircuit": "understanding",
+      "userLine": "You organize observations into clear, structured language; opinions become persuasive only when grounded in concrete details."
+    },
+    {
+      "id": "23-43",
+      "paddedId": "23-43",
+      "gates": [
+        23,
+        43
+      ],
+      "centers": [
+        "throat",
+        "ajna"
+      ],
+      "name": "Structuring",
+      "circuitGroup": "individual",
+      "subCircuit": "knowing",
+      "userLine": "Your original insights often arrive ahead of the room; wait for recognition and invitation so others can actually hear you."
+    },
+    {
+      "id": "11-56",
+      "paddedId": "11-56",
+      "gates": [
+        11,
+        56
+      ],
+      "centers": [
+        "ajna",
+        "throat"
+      ],
+      "name": "Curiosity",
+      "circuitGroup": "collective",
+      "subCircuit": "sensing",
+      "userLine": "Your ideas and stories spark reflection in others\u2014not every idea in your head is meant to be executed by you personally."
+    },
+    {
+      "id": "7-31",
+      "paddedId": "07-31",
+      "gates": [
+        7,
+        31
+      ],
+      "centers": [
+        "g",
+        "throat"
+      ],
+      "name": "The Alpha",
+      "circuitGroup": "collective",
+      "subCircuit": "understanding",
+      "userLine": "You are built to guide when elected or asked to step forward; grabbing the mic uninvited erodes your influence."
+    },
+    {
+      "id": "1-8",
+      "paddedId": "01-08",
+      "gates": [
+        1,
+        8
+      ],
+      "centers": [
+        "g",
+        "throat"
+      ],
+      "name": "Inspiration",
+      "circuitGroup": "individual",
+      "subCircuit": "knowing",
+      "userLine": "Your distinctiveness itself is the contribution; your work and stance persuade far more than explaining yourself."
+    },
+    {
+      "id": "13-33",
+      "paddedId": "13-33",
+      "gates": [
+        13,
+        33
+      ],
+      "centers": [
+        "g",
+        "throat"
+      ],
+      "name": "The Prodigal",
+      "circuitGroup": "collective",
+      "subCircuit": "sensing",
+      "userLine": "People naturally confide in you; stepping back into solitude distills what you heard into durable wisdom."
+    },
+    {
+      "id": "10-20",
+      "paddedId": "10-20",
+      "gates": [
+        10,
+        20
+      ],
+      "centers": [
+        "g",
+        "throat"
+      ],
+      "name": "Awakening",
+      "circuitGroup": "integration",
+      "subCircuit": "integration",
+      "userLine": "Whether you live true to yourself shows up immediately in your words and actions\u2014this channel cannot fake alignment."
+    },
+    {
+      "id": "21-45",
+      "paddedId": "21-45",
+      "gates": [
+        21,
+        45
+      ],
+      "centers": [
+        "heart",
+        "throat"
+      ],
+      "name": "The Money Line",
+      "circuitGroup": "tribal",
+      "subCircuit": "ego",
+      "userLine": "You are built to steward resources and territory cleanly; at its best it is poised leadership, at its worst micromanaging control."
+    },
+    {
+      "id": "12-22",
+      "paddedId": "12-22",
+      "gates": [
+        12,
+        22
+      ],
+      "centers": [
+        "throat",
+        "solarPlexus"
+      ],
+      "name": "Openness",
+      "circuitGroup": "individual",
+      "subCircuit": "knowing",
+      "userLine": "Your social openness and voice move with emotional timing, not flawlessness; speaking at the right moment makes one sentence worth ten."
+    },
+    {
+      "id": "35-36",
+      "paddedId": "35-36",
+      "gates": [
+        35,
+        36
+      ],
+      "centers": [
+        "throat",
+        "solarPlexus"
+      ],
+      "name": "Transitoriness",
+      "circuitGroup": "collective",
+      "subCircuit": "sensing",
+      "userLine": "You mature through lived experience and crisis transitions, turning each chapter into hard-won experiential wisdom for others."
+    },
+    {
+      "id": "16-48",
+      "paddedId": "16-48",
+      "gates": [
+        16,
+        48
+      ],
+      "centers": [
+        "throat",
+        "spleen"
+      ],
+      "name": "The Wavelength",
+      "circuitGroup": "collective",
+      "subCircuit": "understanding",
+      "userLine": "Talent deepens only through repeated practice; enthusiasm without disciplined repetition keeps feeling 'not ready yet.'"
+    },
+    {
+      "id": "20-57",
+      "paddedId": "20-57",
+      "gates": [
+        20,
+        57
+      ],
+      "centers": [
+        "throat",
+        "spleen"
+      ],
+      "name": "The Brainwave",
+      "circuitGroup": "individual",
+      "subCircuit": "knowing",
+      "userLine": "Your spontaneous, in-the-moment intuitive insights are often dead-on\u2014notice what slips out before the mind edits it."
+    },
+    {
+      "id": "20-34",
+      "paddedId": "20-34",
+      "gates": [
+        20,
+        34
+      ],
+      "centers": [
+        "throat",
+        "sacral"
+      ],
+      "name": "Charisma",
+      "circuitGroup": "integration",
+      "subCircuit": "integration",
+      "userLine": "Turning impulse into immediate action is your superpower\u2014yet busyness does not equal alignment. Let Sacral response lead the speed."
+    },
+    {
+      "id": "25-51",
+      "paddedId": "25-51",
+      "gates": [
+        25,
+        51
+      ],
+      "centers": [
+        "g",
+        "heart"
+      ],
+      "name": "Initiation",
+      "circuitGroup": "individual",
+      "subCircuit": "centering",
+      "userLine": "You move through sudden jolts and initiations others rarely experience, giving you unusual steadiness in times of shock."
+    },
+    {
+      "id": "10-57",
+      "paddedId": "10-57",
+      "gates": [
+        10,
+        57
+      ],
+      "centers": [
+        "g",
+        "spleen"
+      ],
+      "name": "Perfected Form",
+      "circuitGroup": "integration",
+      "subCircuit": "integration",
+      "userLine": "Your body's survival intuition is quietly navigating every step, especially in physical safety and self-preservation."
+    },
+    {
+      "id": "5-15",
+      "paddedId": "05-15",
+      "gates": [
+        5,
+        15
+      ],
+      "centers": [
+        "sacral",
+        "g"
+      ],
+      "name": "Rhythm",
+      "circuitGroup": "collective",
+      "subCircuit": "understanding",
+      "userLine": "You carry an innate rhythm; working with your pulse compounds over time, while forcing someone else's pace drains you fast."
+    },
+    {
+      "id": "2-14",
+      "paddedId": "02-14",
+      "gates": [
+        2,
+        14
+      ],
+      "centers": [
+        "g",
+        "sacral"
+      ],
+      "name": "The Beat",
+      "circuitGroup": "individual",
+      "subCircuit": "knowing",
+      "userLine": "Direction and resources are welded together: choosing the right direction before adding effort nourishes you far more than switching tracks."
+    },
+    {
+      "id": "29-46",
+      "paddedId": "29-46",
+      "gates": [
+        29,
+        46
+      ],
+      "centers": [
+        "sacral",
+        "g"
+      ],
+      "name": "Discovery",
+      "circuitGroup": "collective",
+      "subCircuit": "sensing",
+      "userLine": "Once you say a genuine 'yes,' you can go the whole distance; because your commitment is expensive, protect who earns it."
+    },
+    {
+      "id": "10-34",
+      "paddedId": "10-34",
+      "gates": [
+        10,
+        34
+      ],
+      "centers": [
+        "g",
+        "sacral"
+      ],
+      "name": "Exploration",
+      "circuitGroup": "individual",
+      "subCircuit": "centering",
+      "userLine": "You hold tremendous power when acting cleanly from your own conviction; people-pleasing effort harms you deeply."
+    },
+    {
+      "id": "26-44",
+      "paddedId": "26-44",
+      "gates": [
+        26,
+        44
+      ],
+      "centers": [
+        "heart",
+        "spleen"
+      ],
+      "name": "Surrender",
+      "circuitGroup": "tribal",
+      "subCircuit": "ego",
+      "userLine": "You remember past patterns, read people cleanly, and transmit value convincingly; integrity turns persuasion into real service."
+    },
+    {
+      "id": "37-40",
+      "paddedId": "37-40",
+      "gates": [
+        37,
+        40
+      ],
+      "centers": [
+        "solarPlexus",
+        "heart"
+      ],
+      "name": "Community",
+      "circuitGroup": "tribal",
+      "subCircuit": "ego",
+      "userLine": "Belonging, loyalty, and fair exchange matter deeply to you; clarify mutual expectations upfront so devotion never turns into resentment."
+    },
+    {
+      "id": "27-50",
+      "paddedId": "27-50",
+      "gates": [
+        27,
+        50
+      ],
+      "centers": [
+        "sacral",
+        "spleen"
+      ],
+      "name": "Preservation",
+      "circuitGroup": "tribal",
+      "subCircuit": "defense",
+      "userLine": "You instinctively care for others and shoulder responsibility\u2014distinguish what is truly yours before stepping in."
+    },
+    {
+      "id": "34-57",
+      "paddedId": "34-57",
+      "gates": [
+        34,
+        57
+      ],
+      "centers": [
+        "sacral",
+        "spleen"
+      ],
+      "name": "Power",
+      "circuitGroup": "integration",
+      "subCircuit": "integration",
+      "userLine": "Power moves cleanly when guided by intuition; when driven by proving yourself, strain and burnout follow fast."
+    },
+    {
+      "id": "6-59",
+      "paddedId": "06-59",
+      "gates": [
+        6,
+        59
+      ],
+      "centers": [
+        "solarPlexus",
+        "sacral"
+      ],
+      "name": "Mating / Intimacy",
+      "circuitGroup": "tribal",
+      "subCircuit": "defense",
+      "userLine": "You naturally dissolve barriers into intimacy and creative bonding; with clear emotional boundaries, this is a rare gift."
+    },
+    {
+      "id": "42-53",
+      "paddedId": "42-53",
+      "gates": [
+        42,
+        53
+      ],
+      "centers": [
+        "sacral",
+        "root"
+      ],
+      "name": "Maturation",
+      "circuitGroup": "collective",
+      "subCircuit": "sensing",
+      "userLine": "You are built to carry cycles from genuine beginnings all the way to clean completion; unfinished loops linger heavily."
+    },
+    {
+      "id": "3-60",
+      "paddedId": "03-60",
+      "gates": [
+        3,
+        60
+      ],
+      "centers": [
+        "sacral",
+        "root"
+      ],
+      "name": "Mutation",
+      "circuitGroup": "individual",
+      "subCircuit": "knowing",
+      "userLine": "Your breakthroughs grow directly out of limitation and structure\u2014don't despise a constrained starting point."
+    },
+    {
+      "id": "9-52",
+      "paddedId": "09-52",
+      "gates": [
+        9,
+        52
+      ],
+      "centers": [
+        "sacral",
+        "root"
+      ],
+      "name": "Concentration",
+      "circuitGroup": "collective",
+      "subCircuit": "understanding",
+      "userLine": "You can anchor stillness and lock onto a single point deeply; focused on what matters it creates mastery, misdirected it becomes rumination."
+    },
+    {
+      "id": "18-58",
+      "paddedId": "18-58",
+      "gates": [
+        18,
+        58
+      ],
+      "centers": [
+        "spleen",
+        "root"
+      ],
+      "name": "Judgment",
+      "circuitGroup": "collective",
+      "subCircuit": "understanding",
+      "userLine": "You spot instantly what needs correction; aimed at improving systems it shines, aimed at nitpicking people it exhausts everyone."
+    },
+    {
+      "id": "28-38",
+      "paddedId": "28-38",
+      "gates": [
+        28,
+        38
+      ],
+      "centers": [
+        "spleen",
+        "root"
+      ],
+      "name": "Struggle",
+      "circuitGroup": "individual",
+      "subCircuit": "knowing",
+      "userLine": "You do not fear struggle; you fear a meaningless struggle. Fighting for what holds true purpose energizes rather than breaks you."
+    },
+    {
+      "id": "32-54",
+      "paddedId": "32-54",
+      "gates": [
+        32,
+        54
+      ],
+      "centers": [
+        "spleen",
+        "root"
+      ],
+      "name": "Transformation",
+      "circuitGroup": "tribal",
+      "subCircuit": "ego",
+      "userLine": "You hold instinctive ambition and an eye for what endures\u2014build step by solid step with aligned allies."
+    },
+    {
+      "id": "19-49",
+      "paddedId": "19-49",
+      "gates": [
+        19,
+        49
+      ],
+      "centers": [
+        "root",
+        "solarPlexus"
+      ],
+      "name": "Synthesis",
+      "circuitGroup": "tribal",
+      "subCircuit": "ego",
+      "userLine": "You are exquisitely sensitive to shared needs and fair principles; lasting closeness depends on explicit, spoken agreements."
+    },
+    {
+      "id": "39-55",
+      "paddedId": "39-55",
+      "gates": [
+        39,
+        55
+      ],
+      "centers": [
+        "root",
+        "solarPlexus"
+      ],
+      "name": "Emoting",
+      "circuitGroup": "individual",
+      "subCircuit": "knowing",
+      "userLine": "You provoke emotional spirit in rooms and feed on creative depth; wait for mood abundance before chasing inspiration."
+    },
+    {
+      "id": "30-41",
+      "paddedId": "30-41",
+      "gates": [
+        30,
+        41
+      ],
+      "centers": [
+        "solarPlexus",
+        "root"
+      ],
+      "name": "Recognition",
+      "circuitGroup": "collective",
+      "subCircuit": "sensing",
+      "userLine": "Longing and imagination are fuel, meant to drop into one concrete experience at a time rather than spinning in fantasy."
+    }
+  ],
+  "typeMeta": {
+    "manifestor": {
+      "name": "Manifestor",
+      "strategy": "Inform those impacted before acting",
+      "strategyShort": "To Inform",
+      "signature": "Peace",
+      "notSelf": "Anger",
+      "aura": "Closed and repelling energetic field built to independently initiate new cycles without waiting for permission."
+    },
+    "generator": {
+      "name": "Generator",
+      "strategy": "Wait to Respond, trusting Sacral gut signals",
+      "strategyShort": "To Respond",
+      "signature": "Satisfaction",
+      "notSelf": "Frustration",
+      "aura": "Open and enveloping magnetic field built to invest sustained life-force into what sparks genuine response."
+    },
+    "manifestingGenerator": {
+      "name": "Manifesting Generator",
+      "strategy": "Wait to Respond first, then Inform before acting on commitments",
+      "strategyShort": "To Respond & Inform",
+      "signature": "Satisfaction",
+      "notSelf": "Frustration & Anger",
+      "aura": "Open, multi-threaded, high-velocity field built to discover shortcuts and synthesize across domains once lit up."
+    },
+    "projector": {
+      "name": "Projector",
+      "strategy": "Wait for recognition and formal Invitation",
+      "strategyShort": "Wait for the Invitation",
+      "signature": "Success",
+      "notSelf": "Bitterness",
+      "aura": "Focused and penetrating field built to read others deeply and guide systems rather than out-labor them."
+    },
+    "reflector": {
+      "name": "Reflector",
+      "strategy": "Wait a full Lunar Cycle (~28\u201329 days) before major decisions",
+      "strategyShort": "Wait a Lunar Cycle",
+      "signature": "Surprise",
+      "notSelf": "Disappointment",
+      "aura": "Sampling and mirroring field that reflects the true health of a group, room, or environment."
+    }
+  },
+  "authorityMeta": {
+    "emotional": {
+      "name": "Emotional / Solar Plexus",
+      "guidance": "Never finalize major decisions at an emotional peak or trough; ride through the highs and lows of your wave until emotional clarity stabilizes."
+    },
+    "sacral": {
+      "name": "Sacral",
+      "guidance": "Listen to your immediate, present-moment belly response ('uh-huh' yes / 'uh-uh' no) to concrete prompts rather than mental pros-and-cons."
+    },
+    "splenic": {
+      "name": "Splenic",
+      "guidance": "Trust quiet, one-time, in-the-now survival intuition and physical alertness\u2014it speaks softly once and never argues with logic."
+    },
+    "egoManifested": {
+      "name": "Ego Manifested",
+      "guidance": "Ask cleanly: 'Do I genuinely want this and have the willpower to back it?' Commit only to your own desire, then inform others."
+    },
+    "egoProjected": {
+      "name": "Ego Projected",
+      "guidance": "Only enter when genuinely invited, then test against your true willpower, material interest, and capacity to deliver."
+    },
+    "selfProjected": {
+      "name": "Self-Projected",
+      "guidance": "Talk options aloud to trusted sounding boards and listen to what rings true in the sound of your own voice and chest direction."
+    },
+    "mental": {
+      "name": "Mental / Environmental (No Inner Authority)",
+      "guidance": "Rely on physical environment quality and trusted sounding boards; clarity crystallizes by hearing your thinking echoed in safe spaces."
+    },
+    "lunar": {
+      "name": "Lunar Cycle",
+      "guidance": "Sample major choices across a complete ~28\u201329 day lunar transit cycle while talking with trusted allies in nourishing spaces."
+    }
+  },
+  "definitionMeta": {
+    "none": {
+      "name": "No Definition",
+      "note": "All nine centers are undefined, highly responsive to planetary transits and environment (Reflectors only)."
+    },
+    "single": {
+      "name": "Single Definition",
+      "note": "All defined centers form one continuous circuit; inner processing and decision flow feel self-contained and swift."
+    },
+    "split": {
+      "name": "Split Definition",
+      "note": "Defined centers form 2 separate islands; naturally draws you toward bridging gates or companions to feel whole."
+    },
+    "tripleSplit": {
+      "name": "Triple Split Definition",
+      "note": "Defined centers form 3 islands; thrives in moving public spaces where diverse auras bridge parts without over-attaching to one person."
+    },
+    "quadrupleSplit": {
+      "name": "Quadruple Split Definition",
+      "note": "Defined centers form 4 islands; deeply complex inner synthesis requiring generous unhurried time for major commitments."
+    }
+  },
+  "profilesMeta": {
+    "1/3": {
+      "code": "1/3",
+      "name": "Investigator / Martyr",
+      "angle": "rightAngle",
+      "line1Theme": "Foundational Research",
+      "line2Theme": "Experiential Trial & Error"
+    },
+    "1/4": {
+      "code": "1/4",
+      "name": "Investigator / Opportunist",
+      "angle": "rightAngle",
+      "line1Theme": "Foundational Research",
+      "line2Theme": "Trusted Network Flow"
+    },
+    "2/4": {
+      "code": "2/4",
+      "name": "Hermit / Opportunist",
+      "angle": "rightAngle",
+      "line1Theme": "Natural Gift in Solitude",
+      "line2Theme": "Called Out by Network"
+    },
+    "2/5": {
+      "code": "2/5",
+      "name": "Hermit / Heretic",
+      "angle": "rightAngle",
+      "line1Theme": "Natural Gift in Solitude",
+      "line2Theme": "Projected Problem-Solver"
+    },
+    "3/5": {
+      "code": "3/5",
+      "name": "Martyr / Heretic",
+      "angle": "rightAngle",
+      "line1Theme": "Hands-On Testing",
+      "line2Theme": "Practical Breakthrough"
+    },
+    "3/6": {
+      "code": "3/6",
+      "name": "Martyr / Role Model",
+      "angle": "rightAngle",
+      "line1Theme": "Hands-On Discovery",
+      "line2Theme": "Three-Stage Maturation"
+    },
+    "4/6": {
+      "code": "4/6",
+      "name": "Opportunist / Role Model",
+      "angle": "rightAngle",
+      "line1Theme": "Circle Influence",
+      "line2Theme": "Three-Stage Exemplar"
+    },
+    "4/1": {
+      "code": "4/1",
+      "name": "Opportunist / Investigator",
+      "angle": "juxtaposition",
+      "line1Theme": "Fixed Network Path",
+      "line2Theme": "Deep Inner Foundation"
+    },
+    "5/1": {
+      "code": "5/1",
+      "name": "Heretic / Investigator",
+      "angle": "leftAngle",
+      "line1Theme": "Universalizing Impact",
+      "line2Theme": "Empirical Foundation"
+    },
+    "5/2": {
+      "code": "5/2",
+      "name": "Heretic / Hermit",
+      "angle": "leftAngle",
+      "line1Theme": "Projected Resolution",
+      "line2Theme": "Natural Unselfconscious Gift"
+    },
+    "6/2": {
+      "code": "6/2",
+      "name": "Role Model / Hermit",
+      "angle": "leftAngle",
+      "line1Theme": "Objective Perspective",
+      "line2Theme": "Natural Authenticity"
+    },
+    "6/3": {
+      "code": "6/3",
+      "name": "Role Model / Martyr",
+      "angle": "leftAngle",
+      "line1Theme": "Macro Synthesis",
+      "line2Theme": "Lifelong Experimentation"
+    }
+  },
+  "quarterMeta": {
+    "initiation": {
+      "name": "Quarter of Initiation",
+      "theme": "Purpose fulfilled through Mind, inquiry, and mental architecture."
+    },
+    "civilization": {
+      "name": "Quarter of Civilization",
+      "theme": "Purpose fulfilled through Form, tangible building, and expression."
+    },
+    "duality": {
+      "name": "Quarter of Duality",
+      "theme": "Purpose fulfilled through Bonding, intimacy, and aware relationship."
+    },
+    "mutation": {
+      "name": "Quarter of Mutation",
+      "theme": "Purpose fulfilled through Transformation, energy mutation, and inner essence."
+    }
+  },
+  "phsColors": {
+    "determination": [
+      "",
+      "Appetite (C1)",
+      "Taste (C2)",
+      "Thirst (C3)",
+      "Touch (C4)",
+      "Sound (C5)",
+      "Light (C6)"
+    ],
+    "environment": [
+      "",
+      "Caves (C1)",
+      "Markets (C2)",
+      "Kitchens (C3)",
+      "Mountains (C4)",
+      "Valleys (C5)",
+      "Shores (C6)"
+    ],
+    "perspective": [
+      "",
+      "Survival (C1)",
+      "Possibility (C2)",
+      "Power (C3)",
+      "Wanting (C4)",
+      "Probability (C5)",
+      "Personal (C6)"
+    ],
+    "motivation": [
+      "",
+      "Fear (C1)",
+      "Hope (C2)",
+      "Desire (C3)",
+      "Need (C4)",
+      "Guilt (C5)",
+      "Innocence (C6)"
+    ]
+  },
+  "crossesBySunGate": {
+    "1": {
+      "rightAngle": "Right Angle Cross of The Sphinx 4",
+      "juxtaposition": "Juxtaposition Cross of Self-Expression",
+      "leftAngle": "Left Angle Cross of Defiance 2"
+    },
+    "2": {
+      "rightAngle": "Right Angle Cross of The Sphinx 2",
+      "juxtaposition": "Juxtaposition Cross of The Driver",
+      "leftAngle": "Left Angle Cross of Defiance 1"
+    },
+    "3": {
+      "rightAngle": "Right Angle Cross of Laws 1",
+      "juxtaposition": "Juxtaposition Cross of Mutation",
+      "leftAngle": "Left Angle Cross of Wishes 1"
+    },
+    "4": {
+      "rightAngle": "Right Angle Cross of Explanation 3",
+      "juxtaposition": "Juxtaposition Cross of Formulization",
+      "leftAngle": "Left Angle Cross of Revolution 2"
+    },
+    "5": {
+      "rightAngle": "Right Angle Cross of Consciousness 4",
+      "juxtaposition": "Juxtaposition Cross of Habits",
+      "leftAngle": "Left Angle Cross of Separation 2"
+    },
+    "6": {
+      "rightAngle": "Right Angle Cross of Eden 3",
+      "juxtaposition": "Juxtaposition Cross of Conflict",
+      "leftAngle": "Left Angle Cross of The Plane 2"
+    },
+    "7": {
+      "rightAngle": "Right Angle Cross of The Sphinx 3",
+      "juxtaposition": "Juxtaposition Cross of Interaction",
+      "leftAngle": "Left Angle Cross of Masks 2"
+    },
+    "8": {
+      "rightAngle": "Right Angle Cross of Contagion 2",
+      "juxtaposition": "Juxtaposition Cross of Contribution",
+      "leftAngle": "Left Angle Cross of Uncertainty 1"
+    },
+    "9": {
+      "rightAngle": "Right Angle Cross of Planning 4",
+      "juxtaposition": "Juxtaposition Cross of Focus",
+      "leftAngle": "Left Angle Cross of Identification 2"
+    },
+    "10": {
+      "rightAngle": "Right Angle Cross of The Vessel of Love 4",
+      "juxtaposition": "Juxtaposition Cross of Behavior",
+      "leftAngle": "Left Angle Cross of Prevention 2"
+    },
+    "11": {
+      "rightAngle": "Right Angle Cross of Eden 4",
+      "juxtaposition": "Juxtaposition Cross of Ideas",
+      "leftAngle": "Left Angle Cross of Education 2"
+    },
+    "12": {
+      "rightAngle": "Right Angle Cross of Eden 2",
+      "juxtaposition": "Juxtaposition Cross of Articulation",
+      "leftAngle": "Left Angle Cross of Education 1"
+    },
+    "13": {
+      "rightAngle": "Right Angle Cross of The Sphinx 1",
+      "juxtaposition": "Juxtaposition Cross of Listening",
+      "leftAngle": "Left Angle Cross of Masks 1"
+    },
+    "14": {
+      "rightAngle": "Right Angle Cross of Contagion 4",
+      "juxtaposition": "Juxtaposition Cross of Empowering",
+      "leftAngle": "Left Angle Cross of Uncertainty 2"
+    },
+    "15": {
+      "rightAngle": "Right Angle Cross of The Vessel of Love 2",
+      "juxtaposition": "Juxtaposition Cross of Extremes",
+      "leftAngle": "Left Angle Cross of Prevention 1"
+    },
+    "16": {
+      "rightAngle": "Right Angle Cross of Planning 2",
+      "juxtaposition": "Juxtaposition Cross of Experimentation",
+      "leftAngle": "Left Angle Cross of Identification 1"
+    },
+    "17": {
+      "rightAngle": "Right Angle Cross of Service 1",
+      "juxtaposition": "Juxtaposition Cross of Opinions",
+      "leftAngle": "Left Angle Cross of Upheaval 1"
+    },
+    "18": {
+      "rightAngle": "Right Angle Cross of Service 3",
+      "juxtaposition": "Juxtaposition Cross of Correction",
+      "leftAngle": "Left Angle Cross of Upheaval 2"
+    },
+    "19": {
+      "rightAngle": "Right Angle Cross of The Four Ways 4",
+      "juxtaposition": "Juxtaposition Cross of Need",
+      "leftAngle": "Left Angle Cross of Refinement 2"
+    },
+    "20": {
+      "rightAngle": "Right Angle Cross of The Sleeping Phoenix 2",
+      "juxtaposition": "Juxtaposition Cross of The Now",
+      "leftAngle": "Left Angle Cross of Duality 1"
+    },
+    "21": {
+      "rightAngle": "Right Angle Cross of Tension 1",
+      "juxtaposition": "Juxtaposition Cross of Control",
+      "leftAngle": "Left Angle Cross of Endeavor 1"
+    },
+    "22": {
+      "rightAngle": "Right Angle Cross of Rulership 1",
+      "juxtaposition": "Juxtaposition Cross of Grace",
+      "leftAngle": "Left Angle Cross of Informing 1"
+    },
+    "23": {
+      "rightAngle": "Right Angle Cross of Explanation 2",
+      "juxtaposition": "Juxtaposition Cross of Assimilation",
+      "leftAngle": "Left Angle Cross of Dedication 1"
+    },
+    "24": {
+      "rightAngle": "Right Angle Cross of The Four Ways 1",
+      "juxtaposition": "Juxtaposition Cross of Rationalization",
+      "leftAngle": "Left Angle Cross of Incarnation 1"
+    },
+    "25": {
+      "rightAngle": "Right Angle Cross of The Vessel of Love 1",
+      "juxtaposition": "Juxtaposition Cross of Innocence",
+      "leftAngle": "Left Angle Cross of Healing 1"
+    },
+    "26": {
+      "rightAngle": "Right Angle Cross of Rulership 4",
+      "juxtaposition": "Juxtaposition Cross of The Trickster",
+      "leftAngle": "Left Angle Cross of Confrontation 2"
+    },
+    "27": {
+      "rightAngle": "Right Angle Cross of The Unexpected 1",
+      "juxtaposition": "Juxtaposition Cross of Caring",
+      "leftAngle": "Left Angle Cross of Alignment 1"
+    },
+    "28": {
+      "rightAngle": "Right Angle Cross of The Unexpected 3",
+      "juxtaposition": "Juxtaposition Cross of Risks",
+      "leftAngle": "Left Angle Cross of Alignment 2"
+    },
+    "29": {
+      "rightAngle": "Right Angle Cross of Contagion 3",
+      "juxtaposition": "Juxtaposition Cross of Commitment",
+      "leftAngle": "Left Angle Cross of Industry 2"
+    },
+    "30": {
+      "rightAngle": "Right Angle Cross of Contagion 1",
+      "juxtaposition": "Juxtaposition Cross of Fates",
+      "leftAngle": "Left Angle Cross of Industry 1"
+    },
+    "31": {
+      "rightAngle": "Right Angle Cross of The Unexpected 2",
+      "juxtaposition": "Juxtaposition Cross of Influence",
+      "leftAngle": "Left Angle Cross of The Alpha 1"
+    },
+    "32": {
+      "rightAngle": "Right Angle Cross of Maya 3",
+      "juxtaposition": "Juxtaposition Cross of Conservation",
+      "leftAngle": "Left Angle Cross of Limitation 2"
+    },
+    "33": {
+      "rightAngle": "Right Angle Cross of The Four Ways 2",
+      "juxtaposition": "Juxtaposition Cross of Retreat",
+      "leftAngle": "Left Angle Cross of Refinement 1"
+    },
+    "34": {
+      "rightAngle": "Right Angle Cross of The Sleeping Phoenix 4",
+      "juxtaposition": "Juxtaposition Cross of Power",
+      "leftAngle": "Left Angle Cross of Duality 2"
+    },
+    "35": {
+      "rightAngle": "Right Angle Cross of Consciousness 2",
+      "juxtaposition": "Juxtaposition Cross of Experience",
+      "leftAngle": "Left Angle Cross of Separation 1"
+    },
+    "36": {
+      "rightAngle": "Right Angle Cross of Eden 1",
+      "juxtaposition": "Juxtaposition Cross of Crisis",
+      "leftAngle": "Left Angle Cross of The Plane 1"
+    },
+    "37": {
+      "rightAngle": "Right Angle Cross of Planning 1",
+      "juxtaposition": "Juxtaposition Cross of Bargains",
+      "leftAngle": "Left Angle Cross of Migration 1"
+    },
+    "38": {
+      "rightAngle": "Right Angle Cross of Tension 4",
+      "juxtaposition": "Juxtaposition Cross of Opposition",
+      "leftAngle": "Left Angle Cross of Individualism 2"
+    },
+    "39": {
+      "rightAngle": "Right Angle Cross of Tension 2",
+      "juxtaposition": "Juxtaposition Cross of Provocation",
+      "leftAngle": "Left Angle Cross of Individualism 1"
+    },
+    "40": {
+      "rightAngle": "Right Angle Cross of Planning 3",
+      "juxtaposition": "Juxtaposition Cross of Denial",
+      "leftAngle": "Left Angle Cross of Migration 2"
+    },
+    "41": {
+      "rightAngle": "Right Angle Cross of The Unexpected 4",
+      "juxtaposition": "Juxtaposition Cross of Fantasy",
+      "leftAngle": "Left Angle Cross of The Alpha 2"
+    },
+    "42": {
+      "rightAngle": "Right Angle Cross of Maya 1",
+      "juxtaposition": "Juxtaposition Cross of Completion",
+      "leftAngle": "Left Angle Cross of Limitation 1"
+    },
+    "43": {
+      "rightAngle": "Right Angle Cross of Explanation 4",
+      "juxtaposition": "Juxtaposition Cross of Insight",
+      "leftAngle": "Left Angle Cross of Dedication 2"
+    },
+    "44": {
+      "rightAngle": "Right Angle Cross of The Four Ways 3",
+      "juxtaposition": "Juxtaposition Cross of Alertness",
+      "leftAngle": "Left Angle Cross of Incarnation 2"
+    },
+    "45": {
+      "rightAngle": "Right Angle Cross of Rulership 2",
+      "juxtaposition": "Juxtaposition Cross of Possession",
+      "leftAngle": "Left Angle Cross of Confrontation 1"
+    },
+    "46": {
+      "rightAngle": "Right Angle Cross of The Vessel of Love 3",
+      "juxtaposition": "Juxtaposition Cross of Serendipity",
+      "leftAngle": "Left Angle Cross of Healing 2"
+    },
+    "47": {
+      "rightAngle": "Right Angle Cross of Rulership 3",
+      "juxtaposition": "Juxtaposition Cross of Oppression",
+      "leftAngle": "Left Angle Cross of Informing 2"
+    },
+    "48": {
+      "rightAngle": "Right Angle Cross of Tension 3",
+      "juxtaposition": "Juxtaposition Cross of Depth",
+      "leftAngle": "Left Angle Cross of Endeavor 2"
+    },
+    "49": {
+      "rightAngle": "Right Angle Cross of Explanation 1",
+      "juxtaposition": "Juxtaposition Cross of Principles",
+      "leftAngle": "Left Angle Cross of Revolution 1"
+    },
+    "50": {
+      "rightAngle": "Right Angle Cross of Laws 3",
+      "juxtaposition": "Juxtaposition Cross of Values",
+      "leftAngle": "Left Angle Cross of Wishes 2"
+    },
+    "51": {
+      "rightAngle": "Right Angle Cross of Penetration 1",
+      "juxtaposition": "Juxtaposition Cross of Shock",
+      "leftAngle": "Left Angle Cross of The Clarion 1"
+    },
+    "52": {
+      "rightAngle": "Right Angle Cross of Service 2",
+      "juxtaposition": "Juxtaposition Cross of Stillness",
+      "leftAngle": "Left Angle Cross of Demands 1"
+    },
+    "53": {
+      "rightAngle": "Right Angle Cross of Penetration 2",
+      "juxtaposition": "Juxtaposition Cross of Beginnings",
+      "leftAngle": "Left Angle Cross of Cycles 1"
+    },
+    "54": {
+      "rightAngle": "Right Angle Cross of Penetration 4",
+      "juxtaposition": "Juxtaposition Cross of Ambition",
+      "leftAngle": "Left Angle Cross of Cycles 2"
+    },
+    "55": {
+      "rightAngle": "Right Angle Cross of The Sleeping Phoenix 1",
+      "juxtaposition": "Juxtaposition Cross of Moods",
+      "leftAngle": "Left Angle Cross of Spirit 1"
+    },
+    "56": {
+      "rightAngle": "Right Angle Cross of Laws 2",
+      "juxtaposition": "Juxtaposition Cross of Stimulation",
+      "leftAngle": "Left Angle Cross of Distraction 1"
+    },
+    "57": {
+      "rightAngle": "Right Angle Cross of Penetration 3",
+      "juxtaposition": "Juxtaposition Cross of Intuition",
+      "leftAngle": "Left Angle Cross of The Clarion 2"
+    },
+    "58": {
+      "rightAngle": "Right Angle Cross of Service 4",
+      "juxtaposition": "Juxtaposition Cross of Vitality",
+      "leftAngle": "Left Angle Cross of Demands 2"
+    },
+    "59": {
+      "rightAngle": "Right Angle Cross of The Sleeping Phoenix 3",
+      "juxtaposition": "Juxtaposition Cross of Strategy",
+      "leftAngle": "Left Angle Cross of Spirit 2"
+    },
+    "60": {
+      "rightAngle": "Right Angle Cross of Laws 4",
+      "juxtaposition": "Juxtaposition Cross of Limitation",
+      "leftAngle": "Left Angle Cross of Distraction 2"
+    },
+    "61": {
+      "rightAngle": "Right Angle Cross of Maya 4",
+      "juxtaposition": "Juxtaposition Cross of Thinking",
+      "leftAngle": "Left Angle Cross of Obscuration 2"
+    },
+    "62": {
+      "rightAngle": "Right Angle Cross of Maya 2",
+      "juxtaposition": "Juxtaposition Cross of Detail",
+      "leftAngle": "Left Angle Cross of Obscuration 1"
+    },
+    "63": {
+      "rightAngle": "Right Angle Cross of Consciousness 1",
+      "juxtaposition": "Juxtaposition Cross of Doubts",
+      "leftAngle": "Left Angle Cross of Dominion 1"
+    },
+    "64": {
+      "rightAngle": "Right Angle Cross of Consciousness 3",
+      "juxtaposition": "Juxtaposition Cross of Confusion",
+      "leftAngle": "Left Angle Cross of Dominion 2"
+    }
+  }
+}

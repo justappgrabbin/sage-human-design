@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Human Design</string>
+    <string name="nav_bodygraph">BodyGraph</string>
+    <string name="nav_readings_lab">Readings</string>
+    <string name="nav_cycles_synastry">Cycles</string>
+    <string name="nav_ai_consultant">Consultant</string>
+    <string name="auth_eyebrow">HUMAN DESIGN ATLAS &amp; EXPERIMENT</string>
+    <string name="auth_title">Rave BodyGraph &amp; Living Synthesis</string>
+    <string name="auth_subtitle">Deterministic -88° solar arc charts, exact Rave geometry, deep interpretation maps, and testable self-experiments.</string>
+    <string name="auth_feature_bodygraph_title">Authentic Rave BodyGraph</string>
+    <string name="auth_feature_bodygraph_desc">9 centers, 36 channels, 64 gates with Red Design &amp; Black Personality planetary columns and Variable arrows.</string>
+    <string name="auth_feature_maps_title">Deep Interpretation Maps &amp; Sensitivity</string>
+    <string name="auth_feature_maps_desc">Body, Talent, Wealth, Relationship, Mission, Career, and birth-time uncertainty sensitivity checks.</string>
+    <string name="auth_feature_experiment_title">Transits, Synastry &amp; 14-Day Lab</string>
+    <string name="auth_feature_experiment_desc">Daily transit overlays, major life returns, composite charts, and AI-guided reality experiments synced to your account.</string>
+    <string name="auth_sign_in_button">Sign in with Google</string>
+    <string name="auth_privacy_note">Your saved charts, experiment logs, and readings sync privately to your account.</string>
+</resources>

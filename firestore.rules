@@ -1,0 +1,248 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    match /users/{userId} {
+      function isOwner() {
+        return request.auth != null && request.auth.uid == userId;
+      }
+
+      match /charts/{chartId} {
+        allow list: if isOwner();
+        allow get, delete: if isOwner() && chartId.matches('^[a-zA-Z0-9_\\-]{1,128}$');
+        allow create: if isOwner() &&
+                         chartId.matches('^[a-zA-Z0-9_\\-]{1,128}$') &&
+                         request.resource.data.keys().hasAll(['userId', 'name', 'birthDate', 'birthTime', 'timezoneId', 'utcOffsetMinutes', 'uncertaintyMinutes', 'nodeMode', 'primaryChart', 'createdAt', 'updatedAt']) &&
+                         request.resource.data.keys().hasOnly(['userId', 'name', 'birthDate', 'birthTime', 'timezoneId', 'utcOffsetMinutes', 'uncertaintyMinutes', 'nodeMode', 'placeLabel', 'primaryChart', 'createdAt', 'updatedAt']) &&
+                         request.resource.data.userId == userId &&
+                         request.resource.data.name is string && request.resource.data.name.size() >= 1 && request.resource.data.name.size() <= 80 &&
+                         request.resource.data.birthDate is string && request.resource.data.birthDate.matches('^\\d{4}-\\d{2}-\\d{2}$') &&
+                         request.resource.data.birthTime is string && request.resource.data.birthTime.matches('^\\d{2}:\\d{2}$') &&
+                         request.resource.data.timezoneId is string && request.resource.data.timezoneId.size() >= 1 && request.resource.data.timezoneId.size() <= 80 &&
+                         request.resource.data.utcOffsetMinutes is int && request.resource.data.utcOffsetMinutes >= -720 && request.resource.data.utcOffsetMinutes <= 840 &&
+                         request.resource.data.uncertaintyMinutes is int && request.resource.data.uncertaintyMinutes >= 0 && request.resource.data.uncertaintyMinutes <= 720 &&
+                         request.resource.data.nodeMode in ['true', 'mean'] &&
+                         (!('placeLabel' in request.resource.data) || (request.resource.data.placeLabel is string && request.resource.data.placeLabel.size() <= 120)) &&
+                         request.resource.data.primaryChart is bool &&
+                         request.resource.data.createdAt is timestamp && request.resource.data.createdAt <= request.time &&
+                         request.resource.data.updatedAt is timestamp && request.resource.data.updatedAt <= request.time;
+        allow update: if isOwner() &&
+                         chartId.matches('^[a-zA-Z0-9_\\-]{1,128}$') &&
+                         request.resource.data.diff(resource.data).affectedKeys().hasOnly(['name', 'birthDate', 'birthTime', 'timezoneId', 'utcOffsetMinutes', 'uncertaintyMinutes', 'nodeMode', 'placeLabel', 'primaryChart', 'updatedAt']) &&
+                         request.resource.data.name is string && request.resource.data.name.size() >= 1 && request.resource.data.name.size() <= 80 &&
+                         request.resource.data.birthDate is string && request.resource.data.birthDate.matches('^\\d{4}-\\d{2}-\\d{2}$') &&
+                         request.resource.data.birthTime is string && request.resource.data.birthTime.matches('^\\d{2}:\\d{2}$') &&
+                         request.resource.data.timezoneId is string && request.resource.data.timezoneId.size() >= 1 && request.resource.data.timezoneId.size() <= 80 &&
+                         request.resource.data.utcOffsetMinutes is int && request.resource.data.utcOffsetMinutes >= -720 && request.resource.data.utcOffsetMinutes <= 840 &&
+                         request.resource.data.uncertaintyMinutes is int && request.resource.data.uncertaintyMinutes >= 0 && request.resource.data.uncertaintyMinutes <= 720 &&
+                         request.resource.data.nodeMode in ['true', 'mean'] &&
+                         request.resource.data.primaryChart is bool &&
+                         request.resource.data.updatedAt is timestamp && request.resource.data.updatedAt <= request.time;
+      }
+
+      match /experiments/{experimentId} {
+        allow list: if isOwner();
+        allow get, delete: if isOwner() && experimentId.matches('^[a-zA-Z0-9_\\-]{1,128}$');
+        allow create: if isOwner() &&
+                         experimentId.matches('^[a-zA-Z0-9_\\-]{1,128}$') &&
+                         request.resource.data.keys().hasAll(['userId', 'chartId', 'dayNumber', 'hypothesis', 'context', 'somaticSignal', 'actionTaken', 'outcome', 'verdict', 'createdAt', 'updatedAt']) &&
+                         request.resource.data.keys().hasOnly(['userId', 'chartId', 'dayNumber', 'hypothesis', 'context', 'somaticSignal', 'actionTaken', 'outcome', 'verdict', 'createdAt', 'updatedAt']) &&
+                         request.resource.data.userId == userId &&
+                         request.resource.data.chartId is string && request.resource.data.chartId.matches('^[a-zA-Z0-9_\\-]{1,128}$') &&
+                         request.resource.data.dayNumber is int && request.resource.data.dayNumber >= 1 && request.resource.data.dayNumber <= 30 &&
+                         request.resource.data.hypothesis is string && request.resource.data.hypothesis.size() >= 1 && request.resource.data.hypothesis.size() <= 400 &&
+                         request.resource.data.context is string && request.resource.data.context.size() >= 1 && request.resource.data.context.size() <= 500 &&
+                         request.resource.data.somaticSignal is string && request.resource.data.somaticSignal.size() >= 1 && request.resource.data.somaticSignal.size() <= 400 &&
+                         request.resource.data.actionTaken is string && request.resource.data.actionTaken.size() >= 1 && request.resource.data.actionTaken.size() <= 500 &&
+                         request.resource.data.outcome is string && request.resource.data.outcome.size() <= 500 &&
+                         request.resource.data.verdict in ['observing', 'supported', 'refuted', 'inconclusive'] &&
+                         request.resource.data.createdAt is timestamp && request.resource.data.createdAt <= request.time &&
+                         request.resource.data.updatedAt is timestamp && request.resource.data.updatedAt <= request.time;
+        allow update: if isOwner() &&
+                         experimentId.matches('^[a-zA-Z0-9_\\-]{1,128}$') &&
+                         request.resource.data.diff(resource.data).affectedKeys().hasOnly(['dayNumber', 'hypothesis', 'context', 'somaticSignal', 'actionTaken', 'outcome', 'verdict', 'updatedAt']) &&
+                         request.resource.data.dayNumber is int && request.resource.data.dayNumber >= 1 && request.resource.data.dayNumber <= 30 &&
+                         request.resource.data.outcome is string && request.resource.data.outcome.size() <= 500 &&
+                         request.resource.data.verdict in ['observing', 'supported', 'refuted', 'inconclusive'] &&
+                         request.resource.data.updatedAt is timestamp && request.resource.data.updatedAt <= request.time;
+      }
+
+      match /consultations/{messageId} {
+        allow list: if isOwner();
+        allow get, delete: if isOwner() && messageId.matches('^[a-zA-Z0-9_\\-]{1,128}$');
+        allow create: if isOwner() &&
+                         messageId.matches('^[a-zA-Z0-9_\\-]{1,128}$') &&
+                         request.resource.data.keys().hasAll(['userId', 'chartId', 'role', 'content', 'createdAt']) &&
+                         request.resource.data.keys().hasOnly(['userId', 'chartId', 'role', 'content', 'mapContext', 'createdAt']) &&
+                         request.resource.data.userId == userId &&
+                         request.resource.data.chartId is string && request.resource.data.chartId.matches('^[a-zA-Z0-9_\\-]{1,128}$') &&
+                         request.resource.data.role in ['user', 'assistant'] &&
+                         request.resource.data.content is string && request.resource.data.content.size() >= 1 && request.resource.data.content.size() <= 16000 &&
+                         (!('mapContext' in request.resource.data) || (request.resource.data.mapContext is string && request.resource.data.mapContext.size() <= 200)) &&
+                         request.resource.data.createdAt is timestamp && request.resource.data.createdAt <= request.time;
+        allow update: if false;
+      }
+
+      match /self_manuals/{manualId} {
+        allow list: if isOwner();
+        allow get, delete: if isOwner() && manualId.matches('^[a-zA-Z0-9_\\-]{1,128}$');
+        allow create: if isOwner() &&
+                         manualId.matches('^[a-zA-Z0-9_\\-]{1,128}$') &&
+                         request.resource.data.keys().hasAll(['userId', 'chartId', 'version', 'title', 'valueHierarchy', 'decisionPrinciples', 'coreTension', 'operatingQuestions', 'fullMarkdown', 'consentedForChoiceSupport', 'createdAt', 'updatedAt']) &&
+                         request.resource.data.keys().hasOnly(['userId', 'chartId', 'version', 'title', 'valueHierarchy', 'decisionPrinciples', 'coreTension', 'operatingQuestions', 'fullMarkdown', 'consentedForChoiceSupport', 'createdAt', 'updatedAt']) &&
+                         request.resource.data.userId == userId &&
+                         request.resource.data.chartId is string && request.resource.data.chartId.matches('^[a-zA-Z0-9_\\-]{1,128}$') &&
+                         request.resource.data.version is int && request.resource.data.version >= 1 && request.resource.data.version <= 100 &&
+                         request.resource.data.title is string && request.resource.data.title.size() >= 1 && request.resource.data.title.size() <= 160 &&
+                         request.resource.data.valueHierarchy is string && request.resource.data.valueHierarchy.size() >= 1 && request.resource.data.valueHierarchy.size() <= 3000 &&
+                         request.resource.data.decisionPrinciples is string && request.resource.data.decisionPrinciples.size() >= 1 && request.resource.data.decisionPrinciples.size() <= 3000 &&
+                         request.resource.data.coreTension is string && request.resource.data.coreTension.size() >= 1 && request.resource.data.coreTension.size() <= 2000 &&
+                         request.resource.data.operatingQuestions is string && request.resource.data.operatingQuestions.size() >= 1 && request.resource.data.operatingQuestions.size() <= 2000 &&
+                         request.resource.data.fullMarkdown is string && request.resource.data.fullMarkdown.size() >= 1 && request.resource.data.fullMarkdown.size() <= 24000 &&
+                         request.resource.data.consentedForChoiceSupport is bool &&
+                         request.resource.data.createdAt is timestamp && request.resource.data.createdAt <= request.time &&
+                         request.resource.data.updatedAt is timestamp && request.resource.data.updatedAt <= request.time;
+        allow update: if isOwner() &&
+                         manualId.matches('^[a-zA-Z0-9_\\-]{1,128}$') &&
+                         request.resource.data.diff(resource.data).affectedKeys().hasOnly(['version', 'title', 'valueHierarchy', 'decisionPrinciples', 'coreTension', 'operatingQuestions', 'fullMarkdown', 'consentedForChoiceSupport', 'updatedAt']) &&
+                         request.resource.data.consentedForChoiceSupport is bool &&
+                         request.resource.data.updatedAt is timestamp && request.resource.data.updatedAt <= request.time;
+      }
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function isValidResonanceBeacon(data) {
+      return data.keys().hasAll([
+        'userId', 'displayName', 'hdType', 'authority', 'profileCode',
+        'incarnationCross', 'incarnationQuarter', 'definedCenters', 'activatedGates',
+        'sunEarthGateLines', 'draconicMeanSunGate', 'draconicTrueSunGate', 'faganSunGate',
+        'locationCity', 'timezoneId', 'utcOffsetMinutes',
+        'goalsAndDreams', 'energeticOffering', 'seekingSupport', 'openForExchange',
+        'createdAt', 'updatedAt'
+      ]) &&
+      data.keys().hasOnly([
+        'userId', 'displayName', 'hdType', 'authority', 'profileCode',
+        'incarnationCross', 'incarnationQuarter', 'definedCenters', 'activatedGates',
+        'sunEarthGateLines', 'draconicMeanSunGate', 'draconicTrueSunGate', 'faganSunGate',
+        'locationCity', 'timezoneId', 'utcOffsetMinutes',
+        'goalsAndDreams', 'energeticOffering', 'seekingSupport', 'openForExchange',
+        'createdAt', 'updatedAt'
+      ]) &&
+      data.userId is string && isValidId(data.userId) &&
+      data.displayName is string && data.displayName.size() >= 1 && data.displayName.size() <= 80 &&
+      data.hdType is string && data.hdType.size() >= 1 && data.hdType.size() <= 40 &&
+      data.authority is string && data.authority.size() >= 1 && data.authority.size() <= 60 &&
+      data.profileCode is string && data.profileCode.size() >= 3 && data.profileCode.size() <= 10 &&
+      data.incarnationCross is string && data.incarnationCross.size() >= 1 && data.incarnationCross.size() <= 120 &&
+      data.incarnationQuarter is string && data.incarnationQuarter.size() >= 1 && data.incarnationQuarter.size() <= 40 &&
+      data.definedCenters is list && data.definedCenters.size() <= 9 && (data.definedCenters.size() == 0 || data.definedCenters[0] is string) &&
+      data.activatedGates is list && data.activatedGates.size() <= 30 && (data.activatedGates.size() == 0 || data.activatedGates[0] is int) &&
+      data.sunEarthGateLines is list && data.sunEarthGateLines.size() == 4 && data.sunEarthGateLines[0] is string &&
+      data.draconicMeanSunGate is int && data.draconicMeanSunGate >= 1 && data.draconicMeanSunGate <= 64 &&
+      data.draconicTrueSunGate is int && data.draconicTrueSunGate >= 1 && data.draconicTrueSunGate <= 64 &&
+      data.faganSunGate is int && data.faganSunGate >= 1 && data.faganSunGate <= 64 &&
+      data.locationCity is string && data.locationCity.size() <= 120 &&
+      data.timezoneId is string && data.timezoneId.size() >= 1 && data.timezoneId.size() <= 80 &&
+      data.utcOffsetMinutes is int && data.utcOffsetMinutes >= -720 && data.utcOffsetMinutes <= 840 &&
+      data.goalsAndDreams is string && data.goalsAndDreams.size() <= 1200 &&
+      data.energeticOffering is string && data.energeticOffering.size() <= 800 &&
+      data.seekingSupport is string && data.seekingSupport.size() <= 800 &&
+      data.openForExchange is bool &&
+      data.createdAt is timestamp && data.createdAt <= request.time &&
+      data.updatedAt is timestamp && data.updatedAt <= request.time;
+    }
+
+    match /resonance_beacons/{beaconId} {
+      allow get, list: if isSignedIn() && (resource.data.openForExchange == true || resource.data.userId == request.auth.uid);
+      allow create: if isSignedIn() &&
+                       isValidId(beaconId) &&
+                       beaconId == request.auth.uid &&
+                       request.resource.data.userId == request.auth.uid &&
+                       isValidResonanceBeacon(request.resource.data);
+      allow update: if isSignedIn() &&
+                       isValidId(beaconId) &&
+                       beaconId == request.auth.uid &&
+                       resource.data.userId == request.auth.uid &&
+                       request.resource.data.userId == resource.data.userId &&
+                       request.resource.data.createdAt == resource.data.createdAt &&
+                       isValidResonanceBeacon(request.resource.data);
+      allow delete: if isSignedIn() && isValidId(beaconId) && resource.data.userId == request.auth.uid;
+    }
+
+    function isValidResonanceLink(data) {
+      return data.keys().hasAll([
+        'fromUserId', 'toUserId', 'fromName', 'toName', 'memberUids',
+        'resonanceScore', 'electromagneticChannels', 'exchangeProposal',
+        'locationNote', 'status', 'createdAt', 'updatedAt'
+      ]) &&
+      data.keys().hasOnly([
+        'fromUserId', 'toUserId', 'fromName', 'toName', 'memberUids',
+        'resonanceScore', 'electromagneticChannels', 'exchangeProposal',
+        'locationNote', 'status', 'createdAt', 'updatedAt'
+      ]) &&
+      data.fromUserId is string && isValidId(data.fromUserId) &&
+      data.toUserId is string && isValidId(data.toUserId) &&
+      data.fromUserId != data.toUserId &&
+      data.fromName is string && data.fromName.size() >= 1 && data.fromName.size() <= 80 &&
+      data.toName is string && data.toName.size() >= 1 && data.toName.size() <= 80 &&
+      data.memberUids is list && data.memberUids.size() == 2 &&
+      data.memberUids.hasAll([data.fromUserId, data.toUserId]) &&
+      data.resonanceScore is int && data.resonanceScore >= 0 && data.resonanceScore <= 100 &&
+      data.electromagneticChannels is list && data.electromagneticChannels.size() <= 20 &&
+      (data.electromagneticChannels.size() == 0 || data.electromagneticChannels[0] is string) &&
+      data.exchangeProposal is string && data.exchangeProposal.size() >= 1 && data.exchangeProposal.size() <= 1000 &&
+      data.locationNote is string && data.locationNote.size() <= 120 &&
+      data.status in ['proposed', 'accepted', 'declined', 'completed'] &&
+      data.createdAt is timestamp && data.createdAt <= request.time &&
+      data.updatedAt is timestamp && data.updatedAt <= request.time;
+    }
+
+    match /resonance_links/{linkId} {
+      allow get, list: if isSignedIn() && (request.auth.uid in resource.data.memberUids);
+      allow create: if isSignedIn() &&
+                       isValidId(linkId) &&
+                       isValidResonanceLink(request.resource.data) &&
+                       request.resource.data.fromUserId == request.auth.uid &&
+                       request.resource.data.status == 'proposed' &&
+                       exists(/databases/$(database)/documents/resonance_beacons/$(request.resource.data.toUserId));
+      allow update: if isSignedIn() &&
+                       isValidId(linkId) &&
+                       (request.auth.uid in resource.data.memberUids) &&
+                       !(resource.data.status in ['declined', 'completed']) &&
+                       request.resource.data.fromUserId == resource.data.fromUserId &&
+                       request.resource.data.toUserId == resource.data.toUserId &&
+                       request.resource.data.memberUids == resource.data.memberUids &&
+                       request.resource.data.createdAt == resource.data.createdAt &&
+                       isValidResonanceLink(request.resource.data) && (
+                         (
+                           request.auth.uid == resource.data.toUserId &&
+                           resource.data.status == 'proposed' &&
+                           request.resource.data.status in ['accepted', 'declined'] &&
+                           request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'updatedAt'])
+                         ) ||
+                         (
+                           resource.data.status == 'accepted' &&
+                           request.resource.data.status == 'completed' &&
+                           request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'updatedAt'])
+                         ) ||
+                         (
+                           request.auth.uid == resource.data.fromUserId &&
+                           resource.data.status == 'proposed' &&
+                           request.resource.data.status == 'proposed' &&
+                           request.resource.data.diff(resource.data).affectedKeys().hasOnly(['exchangeProposal', 'locationNote', 'updatedAt'])
+                         )
+                       );
+      allow delete: if isSignedIn() && isValidId(linkId) && resource.data.fromUserId == request.auth.uid;
+    }
+  }
+}
